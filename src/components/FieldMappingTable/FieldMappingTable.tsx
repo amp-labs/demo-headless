@@ -1,8 +1,8 @@
 import {
-  useConfig,
   useCreateInstallation,
   useDeleteInstallation,
   useInstallation,
+  useLocalConfig,
   useManifest,
   useUpdateInstallation,
 } from "@amp-labs/react";
@@ -88,9 +88,9 @@ export function FieldMappingTable() {
   const { installation } = useInstallation();
 
   // ----------------------------------
-  // Config Read Hook
+  // Config Local Hook - help manage local config draft state
   // ----------------------------------
-  const config = useConfig();
+  const config = useLocalConfig();
 
   // ----------------------------------
   // Mutation handlers
